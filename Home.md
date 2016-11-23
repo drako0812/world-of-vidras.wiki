@@ -1,1 +1,3 @@
-Welcome to the world-of-vidras wiki!
+Welcome to the World of Vidras wiki!
+
+Start with Vidras.
