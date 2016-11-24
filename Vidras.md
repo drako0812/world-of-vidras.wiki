@@ -14,7 +14,7 @@ Vidras consists of 6 continents. These include:
 * [[Arktha]]
 * [[Draconin]]
 
-Vidras has a slightly different [[calendar|Calendar] than Earth.
+Vidras has a slightly different [[calendar|Calendar]] than Earth.
 
 There are many [[minor races|Minor-Races]] that can be found across
 most of Vidras.
