@@ -7,14 +7,14 @@ shorter year.
 
 Vidras consists of 6 continents. These include:
 
-* [Westmarch]
-* [Eastmarch]
-* [Gray Lands](Gray-Lands)
-* [Stormy Isles](Stormy-Isles)
-* [Arktha]
-* [Draconin]
+* [[Westmarch]]
+* [[Eastmarch]]
+* [[Gray Lands|Gray-Lands]]
+* [[Stormy Isles|Stormy-Isles]]
+* [[Arktha]]
+* [[Draconin]]
 
-Vidras has a slightly different [calendar](Calendar) than Earth.
+Vidras has a slightly different [[calendar|Calendar] than Earth.
 
-There are many [minor races](Minor-Races) that can be found across
+There are many [[minor races|Minor-Races]] that can be found across
 most of Vidras.
